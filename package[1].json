@@ -1,0 +1,22 @@
+﻿{
+  "name": "rentsafe-goa",
+  "version": "1.0.0",
+  "description": "Smart Rental Vehicle Sentinel & Accident Telematics for Goa",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "package": "node create-zip.js"
+  },
+  "keywords": [
+    "goa-hackathon",
+    "telematics",
+    "iot",
+    "accident-detection",
+    "smart-city",
+    "tourism-safety",
+    "geofencing",
+    "emergency-response"
+  ],
+  "author": "RentSafe Goa Team",
+  "license": "MIT"
+}
